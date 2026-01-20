@@ -1,0 +1,6 @@
+° Crear un script de armas que tenga todas las armas de fivem para usar que se auto intale la sql con con el mismo nombre que tenes en el core de las armas 
+° Que cuando guardes el arma con un comando te de las balas en formato de 100-30-12 y 1 que seria lo que sobra que con balas individuales puedas hacer cargadores mas grandes etc
+° lo mas probable es que este script lo venda hasta ahora no se 
+° que le puedas poner accesorios a las armas 
+° Todo esto es para el esx inventario default 
+° Opcional que puedas seleccionar en que formato de balas queres que se guarde 
